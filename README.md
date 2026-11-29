@@ -48,3 +48,13 @@ ios/Solitaire/
   UI/                       SwiftUI views (game board, cards, stats, profile, high scores, etc.)
   Images.xcassets/          App icon, card face images, splash assets
 ```
+
+## Support
+
+Questions or problems? Open an issue on this repository.
+
+## Privacy
+
+Solitaire for Savannah does not collect, store, or share any personal data. There are no accounts, no analytics, and no network access. All game progress stays on your device.
+
+Full policy: [PRIVACY.md](PRIVACY.md)
