@@ -1,0 +1,582 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356EC1AD99517003FC87E /* SolitaireEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E356EB1AD99517003FC87E /* SolitaireEngineTests.swift */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */; };
+		45CE0B4C87EF9E0CA4DF0A78 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B4B6F87B6A83CE3EE3D6C58D /* PrivacyInfo.xcprivacy */; };
+		F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11748412D0307B40044C1D9 /* AppDelegate.swift */; };
+		F11800022D0307B40044C1D9 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11800012D0307B40044C1D9 /* GameModels.swift */; };
+		F11800042D0307B40044C1D9 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11800032D0307B40044C1D9 /* Deck.swift */; };
+		F11800062D0307B40044C1D9 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11800052D0307B40044C1D9 /* GameEngine.swift */; };
+		F11800082D0307B40044C1D9 /* GameSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11800072D0307B40044C1D9 /* GameSession.swift */; };
+		F118000A2D0307B40044C1D9 /* SolitaireRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11800092D0307B40044C1D9 /* SolitaireRootView.swift */; };
+		F11E30112D0307B40044C1D9 /* PersistenceKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30012D0307B40044C1D9 /* PersistenceKeys.swift */; };
+		F11E30122D0307B40044C1D9 /* LegacyAsyncStorageMigrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30022D0307B40044C1D9 /* LegacyAsyncStorageMigrator.swift */; };
+		F11E30132D0307B40044C1D9 /* PersistenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30032D0307B40044C1D9 /* PersistenceStore.swift */; };
+		F11E30142D0307B40044C1D9 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30042D0307B40044C1D9 /* AppTheme.swift */; };
+		F11E30152D0307B40044C1D9 /* SharedChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30052D0307B40044C1D9 /* SharedChrome.swift */; };
+		F11E30162D0307B40044C1D9 /* GameBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30062D0307B40044C1D9 /* GameBoardView.swift */; };
+		F11E30172D0307B40044C1D9 /* NativeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30072D0307B40044C1D9 /* NativeCardView.swift */; };
+		F11E30182D0307B40044C1D9 /* GameScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11E30082D0307B40044C1D9 /* GameScreenView.swift */; };
+		F1AA00022D0307B40044C1D9 /* DataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00012D0307B40044C1D9 /* DataModels.swift */; };
+		F1AA00042D0307B40044C1D9 /* DataStores.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00032D0307B40044C1D9 /* DataStores.swift */; };
+		F1AA00062D0307B40044C1D9 /* XPEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00052D0307B40044C1D9 /* XPEngine.swift */; };
+		F1AA00082D0307B40044C1D9 /* AchievementDefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00072D0307B40044C1D9 /* AchievementDefs.swift */; };
+		F1AA000A2D0307B40044C1D9 /* CosmeticDefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00092D0307B40044C1D9 /* CosmeticDefs.swift */; };
+		F1AA000C2D0307B40044C1D9 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA000B2D0307B40044C1D9 /* ProfileView.swift */; };
+		F1AA000E2D0307B40044C1D9 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA000D2D0307B40044C1D9 /* StatsView.swift */; };
+		F1AA00102D0307B40044C1D9 /* HighScoresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA000F2D0307B40044C1D9 /* HighScoresView.swift */; };
+		F1AA00122D0307B40044C1D9 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00112D0307B40044C1D9 /* AchievementsView.swift */; };
+		F1AA00142D0307B40044C1D9 /* CustomizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA00132D0307B40044C1D9 /* CustomizeView.swift */; };
+		F1BB00162D0307B40044C1D9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1BB00152D0307B40044C1D9 /* SettingsView.swift */; };
+		F1CC00012D0307B40044C1D9 /* FeedbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1CC00002D0307B40044C1D9 /* FeedbackManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F31AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = Solitaire;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EB1AD99517003FC87E /* SolitaireEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolitaireEngineTests.swift; sourceTree = "<group>"; };
+		00E356EE1AD99517003FC87E /* SolitaireTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SolitaireTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07F961A680F5B00A75B9A /* Solitaire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Solitaire.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Solitaire/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Solitaire/Info.plist; sourceTree = "<group>"; };
+		AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = Solitaire/SplashScreen.storyboard; sourceTree = "<group>"; };
+		B4B6F87B6A83CE3EE3D6C58D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Solitaire/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F11748412D0307B40044C1D9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Solitaire/AppDelegate.swift; sourceTree = "<group>"; };
+		F11800012D0307B40044C1D9 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		F11800032D0307B40044C1D9 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		F11800052D0307B40044C1D9 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		F11800072D0307B40044C1D9 /* GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GameSession.swift; path = Solitaire/GameSession.swift; sourceTree = "<group>"; };
+		F11800092D0307B40044C1D9 /* SolitaireRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SolitaireRootView.swift; path = Solitaire/SolitaireRootView.swift; sourceTree = "<group>"; };
+		F11900012D0307B40044C1D9 /* NativeApp.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = NativeApp.xcconfig; path = Solitaire/NativeApp.xcconfig; sourceTree = "<group>"; };
+		F11E30012D0307B40044C1D9 /* PersistenceKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceKeys.swift; sourceTree = "<group>"; };
+		F11E30022D0307B40044C1D9 /* LegacyAsyncStorageMigrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyAsyncStorageMigrator.swift; sourceTree = "<group>"; };
+		F11E30032D0307B40044C1D9 /* PersistenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceStore.swift; sourceTree = "<group>"; };
+		F11E30042D0307B40044C1D9 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		F11E30052D0307B40044C1D9 /* SharedChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedChrome.swift; sourceTree = "<group>"; };
+		F11E30062D0307B40044C1D9 /* GameBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameBoardView.swift; sourceTree = "<group>"; };
+		F11E30072D0307B40044C1D9 /* NativeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardView.swift; sourceTree = "<group>"; };
+		F11E30082D0307B40044C1D9 /* GameScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScreenView.swift; sourceTree = "<group>"; };
+		F1AA00012D0307B40044C1D9 /* DataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataModels.swift; sourceTree = "<group>"; };
+		F1AA00032D0307B40044C1D9 /* DataStores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStores.swift; sourceTree = "<group>"; };
+		F1AA00052D0307B40044C1D9 /* XPEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XPEngine.swift; sourceTree = "<group>"; };
+		F1AA00072D0307B40044C1D9 /* AchievementDefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementDefs.swift; sourceTree = "<group>"; };
+		F1AA00092D0307B40044C1D9 /* CosmeticDefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmeticDefs.swift; sourceTree = "<group>"; };
+		F1AA000B2D0307B40044C1D9 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		F1AA000D2D0307B40044C1D9 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		F1AA000F2D0307B40044C1D9 /* HighScoresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighScoresView.swift; sourceTree = "<group>"; };
+		F1AA00112D0307B40044C1D9 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		F1AA00132D0307B40044C1D9 /* CustomizeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomizeView.swift; sourceTree = "<group>"; };
+		F1BB00152D0307B40044C1D9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F1CC00002D0307B40044C1D9 /* FeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FeedbackManager.swift; path = Solitaire/FeedbackManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356E71AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EA1AD99517003FC87E /* SolitaireTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356EB1AD99517003FC87E /* SolitaireEngineTests.swift */,
+			);
+			path = SolitaireTests;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* Solitaire */ = {
+			isa = PBXGroup;
+			children = (
+				F11900012D0307B40044C1D9 /* NativeApp.xcconfig */,
+				F11748412D0307B40044C1D9 /* AppDelegate.swift */,
+				F11800072D0307B40044C1D9 /* GameSession.swift */,
+				F1CC00002D0307B40044C1D9 /* FeedbackManager.swift */,
+				F11800092D0307B40044C1D9 /* SolitaireRootView.swift */,
+				F11E30202D0307B40044C1D9 /* Persistence */,
+				F11E30212D0307B40044C1D9 /* UI */,
+				F118000B2D0307B40044C1D9 /* Engine */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */,
+				B4B6F87B6A83CE3EE3D6C58D /* PrivacyInfo.xcprivacy */,
+			);
+			name = Solitaire;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* Solitaire */,
+				00E356EA1AD99517003FC87E /* SolitaireTests */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* Solitaire.app */,
+				00E356EE1AD99517003FC87E /* SolitaireTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F118000B2D0307B40044C1D9 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				F11800012D0307B40044C1D9 /* GameModels.swift */,
+				F11800032D0307B40044C1D9 /* Deck.swift */,
+				F11800052D0307B40044C1D9 /* GameEngine.swift */,
+				F1AA00052D0307B40044C1D9 /* XPEngine.swift */,
+				F1AA00072D0307B40044C1D9 /* AchievementDefs.swift */,
+				F1AA00092D0307B40044C1D9 /* CosmeticDefs.swift */,
+			);
+			name = Engine;
+			path = Solitaire/Engine;
+			sourceTree = "<group>";
+		};
+		F11E30202D0307B40044C1D9 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				F11E30012D0307B40044C1D9 /* PersistenceKeys.swift */,
+				F11E30022D0307B40044C1D9 /* LegacyAsyncStorageMigrator.swift */,
+				F11E30032D0307B40044C1D9 /* PersistenceStore.swift */,
+				F1AA00012D0307B40044C1D9 /* DataModels.swift */,
+				F1AA00032D0307B40044C1D9 /* DataStores.swift */,
+			);
+			name = Persistence;
+			path = Solitaire/Persistence;
+			sourceTree = "<group>";
+		};
+		F11E30212D0307B40044C1D9 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F11E30042D0307B40044C1D9 /* AppTheme.swift */,
+				F11E30052D0307B40044C1D9 /* SharedChrome.swift */,
+				F11E30062D0307B40044C1D9 /* GameBoardView.swift */,
+				F11E30072D0307B40044C1D9 /* NativeCardView.swift */,
+				F11E30082D0307B40044C1D9 /* GameScreenView.swift */,
+				F1AA000B2D0307B40044C1D9 /* ProfileView.swift */,
+				F1AA000D2D0307B40044C1D9 /* StatsView.swift */,
+				F1AA000F2D0307B40044C1D9 /* HighScoresView.swift */,
+				F1AA00112D0307B40044C1D9 /* AchievementsView.swift */,
+				F1AA00132D0307B40044C1D9 /* CustomizeView.swift */,
+				F1BB00152D0307B40044C1D9 /* SettingsView.swift */,
+			);
+			name = UI;
+			path = Solitaire/UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* SolitaireTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "SolitaireTests" */;
+			buildPhases = (
+				00E356E61AD99517003FC87E /* Sources */,
+				00E356E71AD99517003FC87E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F21AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = SolitaireTests;
+			productName = SolitaireTests;
+			productReference = 00E356EE1AD99517003FC87E /* SolitaireTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* Solitaire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Solitaire" */;
+			buildPhases = (
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Solitaire;
+			productName = Solitaire;
+			productReference = 13B07F961A680F5B00A75B9A /* Solitaire.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1130;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						DevelopmentTeam = 7SXRS53284;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						DevelopmentTeam = 7SXRS53284;
+						LastSwiftMigration = 1250;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Solitaire" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* Solitaire */,
+				00E356ED1AD99517003FC87E /* SolitaireTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */,
+				45CE0B4C87EF9E0CA4DF0A78 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356E61AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356EC1AD99517003FC87E /* SolitaireEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */,
+				F11800022D0307B40044C1D9 /* GameModels.swift in Sources */,
+				F11800042D0307B40044C1D9 /* Deck.swift in Sources */,
+				F11800062D0307B40044C1D9 /* GameEngine.swift in Sources */,
+				F11800082D0307B40044C1D9 /* GameSession.swift in Sources */,
+				F118000A2D0307B40044C1D9 /* SolitaireRootView.swift in Sources */,
+				F11E30112D0307B40044C1D9 /* PersistenceKeys.swift in Sources */,
+				F11E30122D0307B40044C1D9 /* LegacyAsyncStorageMigrator.swift in Sources */,
+				F11E30132D0307B40044C1D9 /* PersistenceStore.swift in Sources */,
+				F11E30142D0307B40044C1D9 /* AppTheme.swift in Sources */,
+				F11E30152D0307B40044C1D9 /* SharedChrome.swift in Sources */,
+				F11E30162D0307B40044C1D9 /* GameBoardView.swift in Sources */,
+				F11E30172D0307B40044C1D9 /* NativeCardView.swift in Sources */,
+				F11E30182D0307B40044C1D9 /* GameScreenView.swift in Sources */,
+				F1AA00022D0307B40044C1D9 /* DataModels.swift in Sources */,
+				F1AA00042D0307B40044C1D9 /* DataStores.swift in Sources */,
+				F1AA00062D0307B40044C1D9 /* XPEngine.swift in Sources */,
+				F1AA00082D0307B40044C1D9 /* AchievementDefs.swift in Sources */,
+				F1AA000A2D0307B40044C1D9 /* CosmeticDefs.swift in Sources */,
+				F1AA000C2D0307B40044C1D9 /* ProfileView.swift in Sources */,
+				F1AA000E2D0307B40044C1D9 /* StatsView.swift in Sources */,
+				F1AA00102D0307B40044C1D9 /* HighScoresView.swift in Sources */,
+				F1AA00122D0307B40044C1D9 /* AchievementsView.swift in Sources */,
+				F1AA00142D0307B40044C1D9 /* CustomizeView.swift in Sources */,
+				F1BB00162D0307B40044C1D9 /* SettingsView.swift in Sources */,
+				F1CC00012D0307B40044C1D9 /* FeedbackManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F21AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* Solitaire */;
+			targetProxy = 00E356F31AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F41AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7SXRS53284;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.forsavannah.SolitaireTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Solitaire.app/Solitaire";
+			};
+			name = Debug;
+		};
+		00E356F51AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7SXRS53284;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.forsavannah.SolitaireTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Solitaire.app/Solitaire";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F11900012D0307B40044C1D9 /* NativeApp.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Solitaire/Solitaire.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7SXRS53284;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Solitaire/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.forsavannah;
+				PRODUCT_NAME = Solitaire;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F11900012D0307B40044C1D9 /* NativeApp.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Solitaire/Solitaire.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7SXRS53284;
+				INFOPLIST_FILE = Solitaire/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.forsavannah;
+				PRODUCT_NAME = Solitaire;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "/usr/lib/swift $(inherited)";
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "/usr/lib/swift $(inherited)";
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "SolitaireTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F41AD99517003FC87E /* Debug */,
+				00E356F51AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Solitaire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Solitaire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

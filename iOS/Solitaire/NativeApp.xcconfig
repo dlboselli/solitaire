@@ -1,0 +1,2 @@
+// Native Swift Solitaire target — does not inherit CocoaPods / React Native flags.
+// (Pods/ may remain on disk for reference until fully removed from the repo.)
