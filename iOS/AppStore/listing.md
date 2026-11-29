@@ -32,11 +32,11 @@ FEATURES
 solitaire,klondike,cards,card game,patience,classic,offline,no ads,achievements,free
 
 ## Support URL
-(needs a page; a GitHub repo page or a page on your portfolio site works)
+https://github.com/dlboselli/solitaire
 
 ## Privacy
 
-- Privacy policy URL: required even for "Data Not Collected"; one sentence on a page you control is enough ("Solitaire for Savannah does not collect, store, or share any personal data.")
+- Privacy policy URL: https://github.com/dlboselli/solitaire/blob/main/PRIVACY.md
 - Privacy nutrition label: Data Not Collected
 - Sign-in required: No
 - No demo account needed for review
